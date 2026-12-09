@@ -22,7 +22,7 @@ pipeline_tag: text-generation
 
 # MoziAI-35B-V3.8 - 可免费本地部署的小而强的多模态 AI
 
-[English](V3.8/README.en.md) | [简体中文](V3.8/README.zh.md) | [繁體中文](V3.8/README.zh-hant.md) | [日本語](V3.8/README.ja.md) | [한국어](V3.8/README.ko.md) | [हिन्दी](V3.8/README.hi.md) | [Deutsch](V3.8/README.de.md) | [Français](V3.8/README.fr.md) | [Nederlands](V3.8/README.nl.md) | [Italiano](V3.8/README.it.md) | [Русский](V3.8/README.ru.md)
+[English](V3.9/README.en.md) | [简体中文](V3.9/README.zh.md) | [繁體中文](V3.9/README.zh-hant.md) | [日本語](V3.9/README.ja.md) | [한국어](V3.9/README.ko.md) | [हिन्दी](V3.9/README.hi.md) | [Deutsch](V3.9/README.de.md) | [Français](V3.9/README.fr.md) | [Nederlands](V3.9/README.nl.md) | [Italiano](V3.9/README.it.md) | [Русский](V3.9/README.ru.md)
 
 ## 模型概述
 
@@ -83,7 +83,7 @@ llama-server \
   -c 131072 -ngl 99 --host 0.0.0.0 --port 8080
 ```
 
-浏览器打开 `http://localhost:8080` 即可开始对话。完整推荐参数与启动命令详见 `V3.8/README.zh.md`。
+浏览器打开 `http://localhost:8080` 即可开始对话。完整推荐参数与启动命令详见 `V3.9/README.zh.md`。
 
 ## 基准速览（编程/推理/代理，与底座同代实测）
 
@@ -93,7 +93,7 @@ llama-server \
 | 推理 | GPQA Diamond **89.2** / HLE (tools) **33.4** |
 | 代理 | MCP-Atlas **70.2** / ClawEval **72.5** / Toolathlon-Verified **48.7** |
 
-> 金融垂直领域（财报解读、量化策略、风控合规、Agent 工具调用）表现显著优于同等体积通用模型。完整 18 项对比表见 `V3.8/README.zh.md` 第 14 节。
+> 金融垂直领域（财报解读、量化策略、风控合规、Agent 工具调用）表现显著优于同等体积通用模型。完整 18 项对比表见 `V3.9/README.zh.md` 第 14 节。
 
 ## Uncensored 去审核
 
