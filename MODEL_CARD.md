@@ -22,7 +22,7 @@ pipeline_tag: text-generation
 
 # MoziAI-35B-V3.8 - A Compact Yet Powerful Multimodal AI for Free Local Deployment
 
-[English](V3.8/README.en.md) | [简体中文](V3.8/README.zh.md) | [繁體中文](V3.8/README.zh-hant.md) | [日本語](V3.8/README.ja.md) | [한국어](V3.8/README.ko.md) | [हिन्दी](V3.8/README.hi.md) | [Deutsch](V3.8/README.de.md) | [Français](V3.8/README.fr.md) | [Nederlands](V3.8/README.nl.md) | [Italiano](V3.8/README.it.md) | [Русский](V3.8/README.ru.md)
+[English](V3.9/README.en.md) | [简体中文](V3.9/README.zh.md) | [繁體中文](V3.9/README.zh-hant.md) | [日本語](V3.9/README.ja.md) | [한국어](V3.9/README.ko.md) | [हिन्दी](V3.9/README.hi.md) | [Deutsch](V3.9/README.de.md) | [Français](V3.9/README.fr.md) | [Nederlands](V3.9/README.nl.md) | [Italiano](V3.9/README.it.md) | [Русский](V3.9/README.ru.md)
 
 ## Model Overview
 
@@ -83,7 +83,7 @@ llama-server \
   -c 131072 -ngl 99 --host 0.0.0.0 --port 8080
 ```
 
-Open `http://localhost:8080` to start chatting. Full recommended parameters and launch commands: see `V3.8/README.en.md`.
+Open `http://localhost:8080` to start chatting. Full recommended parameters and launch commands: see `V3.9/README.en.md`.
 
 ## Benchmark Snapshot (Coding / Reasoning / Agentic, same-generation measurements)
 
@@ -93,7 +93,7 @@ Open `http://localhost:8080` to start chatting. Full recommended parameters and 
 | Reasoning | GPQA Diamond **89.2** / HLE (tools) **33.4** |
 | Agentic | MCP-Atlas **70.2** / ClawEval **72.5** / Toolathlon-Verified **48.7** |
 
-> In the financial vertical (earnings interpretation, quant strategy, risk & compliance, agent tool calling) it significantly outperforms same-size general models. Full 18-item comparison table: section 14 of `V3.8/README.en.md`.
+> In the financial vertical (earnings interpretation, quant strategy, risk & compliance, agent tool calling) it significantly outperforms same-size general models. Full 18-item comparison table: section 14 of `V3.9/README.en.md`.
 
 ## Uncensored
 
